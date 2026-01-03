@@ -1,0 +1,23 @@
+{
+  "name": "lets-learn-backend",
+  "version": "1.0.0",
+  "description": "strengthening backend one",
+  "keywords": [
+    "express",
+    "khalifa"
+  ],
+  "license": "ISC",
+  "author": "Chandrakant Chauhan",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "morgan": "^1.10.1",
+    "winston": "^3.19.0"
+  }
+}

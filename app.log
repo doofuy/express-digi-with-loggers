@@ -1,0 +1,8 @@
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/game\",\"status\":\"201\",\"responseTime\":\"56.672\"}","timestamp":"2026-01-03T07:03:21.761Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/game\",\"status\":\"201\",\"responseTime\":\"0.532\"}","timestamp":"2026-01-03T07:04:27.193Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/game\",\"status\":\"201\",\"responseTime\":\"0.450\"}","timestamp":"2026-01-03T07:04:30.643Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/game\",\"status\":\"201\",\"responseTime\":\"0.892\"}","timestamp":"2026-01-03T07:04:31.721Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/game\",\"status\":\"201\",\"responseTime\":\"0.818\"}","timestamp":"2026-01-03T07:04:32.743Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"GET\",\"url\":\"/games\",\"status\":\"201\",\"responseTime\":\"0.523\"}","timestamp":"2026-01-03T07:04:38.611Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"A post request is made to addd a new game","timestamp":"2026-01-03T07:09:59.686Z"}
+{"level":"\u001b[32minfo\u001b[39m","message":"{\"method\":\"POST\",\"url\":\"/game\",\"status\":\"201\",\"responseTime\":\"21.074\"}","timestamp":"2026-01-03T07:09:59.691Z"}
